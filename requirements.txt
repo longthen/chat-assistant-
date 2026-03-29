@@ -1,0 +1,6 @@
+python-dotenv==1.2.2
+langchain-openai==1.1.12
+langchain-core==1.2.22
+langserve[all]==0.3.3
+fastapi==0.135.2
+uvicorn==0.42.0
